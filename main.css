@@ -1,0 +1,110 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-image: url("resimler/7.jpeg");
+}
+
+#ustAlan {
+    background-image: url("resimler/WhatsApp\ Image\ 2025-12-29\ at\ 09.27.12.jpeg");
+    background-repeat: round;
+    height: 35%;
+    width: 60%;
+    margin: auto;
+
+}
+
+#kat_1 {
+    height: auto;
+    width: 80%;
+    margin: auto;
+}
+
+#menu {
+    width: 20%;
+    height: 58%;
+    margin-top: 0.49%;
+    float: left;
+    margin-left: 20%;
+
+}
+
+
+#icerikAlani {
+    text-align: center;
+    background-color: #facaf6;
+    margin: auto;
+    margin-top: -1%;
+    height: 60%;
+    width: 60%;
+
+}
+
+#icerikAlani p {
+    width: 90%;
+    margin-left: -10%;
+}
+
+#altAlan {
+    height: 10%;
+    background-color: #9b055a;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+}
+
+#altAlan p {
+    color: white;
+    line-height: 55px;
+    margin-bottom: 100%;
+}
+
+.sidebar {
+    height: 100%;
+    width: 160px;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgb(241, 125, 183);
+    overflow-x: hidden;
+    padding-top: 16px;
+}
+
+
+.sidebar a {
+    padding: 6px 8px 6px 16px;
+    text-decoration: none;
+    font-size: 20px;
+    color: #9b055a;
+    display: block;
+}
+
+
+.sidebar a:hover {
+    color: #f1f1f1;
+}
+
+
+.main {
+    margin-left: 160px;
+
+    padding: 0px 10px;
+}
+
+
+@media screen and (max-height: 450px) {
+    .sidebar {
+        padding-top: 15px;
+    }
+
+    .sidebar a {
+        font-size: 18px;
+    }
+}
+
+.hobby {
+    content: url("resimler/hobby.png");
+}
